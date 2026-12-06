@@ -1,6 +1,8 @@
 [python-learning-starter.zip](https://github.com/user-attachments/files/35912162/python-learning-starter.zip)
 ## Hi there 👋
 
+试试[出门倒推器](./departure-planner)，输入截止时间和每一步的耗时，就知道几点该开始准备。
+
 <!--
 **zhifirefly/zhifirefly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
