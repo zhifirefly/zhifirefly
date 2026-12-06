@@ -3,6 +3,10 @@
 
 试试[出门倒推器](./departure-planner)，输入截止时间和每一步的耗时，就知道几点该开始准备。
 
+[账单分摊器](./bill-splitter)能把账单平摊到每个人，零头也算清楚。
+
+[清单抽签器](./list-picker)能从一组备选里随机挑出一个或几个。
+
 <!--
 **zhifirefly/zhifirefly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
