@@ -1,6 +1,13 @@
 [python-learning-starter.zip](https://github.com/user-attachments/files/35912162/python-learning-starter.zip)
 ## Hi there 👋
 
+### 浏览器项目
+
+- [关键路径排程台](./critical-path-planner) · 设置任务依赖，在甘特图上看工期和关键任务。
+- [路径算法实验室](./pathfinding-lab) · 画地图，回放三种算法的搜索过程，比较步数和成本。
+
+### 命令行小工具
+
 试试[出门倒推器](./departure-planner)，输入截止时间和每一步的耗时，就知道几点该开始准备。
 
 [账单分摊器](./bill-splitter)能把账单平摊到每个人，零头也算清楚。
