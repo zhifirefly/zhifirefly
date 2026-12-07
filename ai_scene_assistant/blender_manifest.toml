@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+id = "ai_scene_assistant"
+version = "0.0.0"
+name = "AI Scene Assistant"
+tagline = "Edit Blender scenes with natural language"
+maintainer = "zhifirefly"
+type = "add-on"
+website = "https://github.com/zhifirefly/zhifirefly"
+tags = ["3D View"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+network = "Load local Magpie models and send prompts to the selected API"
+files = "Load Magpie settings and MMD files and save local chat history"
